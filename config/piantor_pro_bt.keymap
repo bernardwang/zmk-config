@@ -14,8 +14,8 @@
 };
 
 &mmv {
-    time-to-max-speed-ms = <250>;
-    acceleration-exponent = <2>;
+    time-to-max-speed-ms = <200>;
+    acceleration-exponent = <0>;
 };
 
 / {
